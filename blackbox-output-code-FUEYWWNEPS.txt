@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VB Video Editor - Wedding Video Specialist in Ahmedabad, Gujarat. Cinematic, traditional, teaser, and highlight edits.">
+    <title>VB Video Editor - Wedding Specialist</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="hero">
+        <h1>VB Video Editor</h1>
+        <p>Wedding Video Specialist (Ahmedabad, Gujarat)</p>
+        <p>Hello! 🙋‍♂️ I’m VB Video Editor from Ahmedabad. I specialize in wedding video editing — cinematic, traditional, teaser, and highlight edits. I work solo, giving every project a personal and creative touch 💫</p>
+        <a href="#portfolio" class="cta-button">View My Work</a>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>If you contact me through a reference, you’ll get a 10% discount 🔥. Message me if you’d like your wedding video to stand out and look cinematic ❤️.</p>
+    </section>
+
+    <section id="services">
+        <h2>Services & Pricing</h2>
+        <ul>
+            <li>Traditional Video (1 Hour) - ₹900</li>
+            <li>Traditional + Cinematic (1 Hour) - ₹1200</li>
+            <li>Traditional Highlight (5 Min) - ₹2000</li>
+            <li>Cinematic Highlight (5 Min) - ₹300</li>
+            <li>Reels - Contact for More</li>
+        </ul>
+        <p>Phone: +91 9033799180 | Professional Editing!</p>
+    </section>
+
+    <section id="portfolio">
+        <h2>My Work Samples</h2>
+        <p>Check out my samples: <a href="https://drive.google.com/drive/folders/1lJ5yWM8KGS9rUuNV9NTnEK09LoF_Wjyf?usp=share_link" target="_blank">Google Drive Folder</a></p>
+        <iframe src="https://drive.google.com/embeddedfolderview?id=1lJ5yWM8KGS9rUuNV9NTnEK09LoF_Wjyf#list" width="100%" height="400" frameborder="0"></iframe>
+        <p>Follow on Instagram: <a href="https://www.instagram.com/_vb.edits05?igsh=MTQ3MWlhdWgxMjZidw==" target="_blank">@_vb.edits05</a></p>
+        <!-- Embed Instagram if possible, or use a widget -->
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: vbeditor2005@gmail.com</p>
+        <p>Instagram: <a href="https://www.instagram.com/_vb.edits05?igsh=MTQ3MWlhdWgxMjZidw==" target="_blank">Link</a></p>
+        <p>Phone: +91 9033799180</p>
+        <form action="https://formspree.io/f/your-form-id" method="POST"> <!-- Replace with your Formspree ID -->
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 VB Video Editor. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
